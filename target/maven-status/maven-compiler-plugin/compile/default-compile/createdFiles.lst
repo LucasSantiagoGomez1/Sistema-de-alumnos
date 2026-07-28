@@ -1,0 +1,6 @@
+com\pdc\sistemaalumnos\model\Alumno.class
+com\pdc\sistemaalumnos\util\PruebaConexion.class
+com\pdc\sistemaalumnos\servlet\ListarAlumnosServlet.class
+com\pdc\sistemaalumnos\dao\AlumnoDAO.class
+com\pdc\sistemaalumnos\util\ConexionBD.class
+com\pdc\sistemaalumnos\servlet\RegistroServlet.class
